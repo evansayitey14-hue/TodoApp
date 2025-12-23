@@ -1,0 +1,392 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    background-color: #0784aa;
+    display: grid;
+    grid-template-columns: 290px 1fr 1fr;
+    grid-template-areas:
+    "aside main  main "
+    "aside  main    main ";
+    min-height: 100vh;
+}
+
+aside{
+    grid-area: aside;
+    background-color: #0784aa;
+    color: rgb(255, 255, 255);
+    height: 100vh;
+    padding: 10px;
+    position: fixed;
+}
+
+main{
+    grid-area: main;
+    min-height: 300vh;
+    background-color: rgb(9, 29, 65);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+/* Aside styles */
+.todoAppTitle{
+    font-size: 30px;
+}
+.asideTitle{
+    margin-top: 20px;
+    font-size:25px;
+}
+
+/*allTodos styles*/
+.allTodos{
+    display: flex;
+    align-items: center;
+    font-size: 15px;
+    margin-top: 10px;
+}
+.allTodos:hover{
+    background-color: rgba(248, 241, 241,0.5);
+    color: black;
+    border-radius: 5px;
+
+}
+
+
+.allTodoCounter{
+    margin-left: 48px;
+    background-color: white;
+    color: black;
+    padding: 2px 6px;
+    border-radius: 50%;
+    font-size: 12px;
+}
+.imageAllTodo{
+    width: 30px;
+    height: 30px;
+    background-image: url('../images/allTask.png');
+    background-size: cover;
+    display: inline-block;
+    margin-right: 10px;
+}
+
+/*TodayTodos styles*/
+.TodayTodos{
+    display: flex;
+    align-items: center;
+    font-size: 15px;
+    margin-top: 10px;
+}
+.TodayTodos:hover{
+    background-color: rgba(248, 241, 241,0.5);
+    color: black;
+    border-radius: 5px;
+
+}
+.todayTodoCounter{
+    margin-left: 70px;
+    background-color: white;
+    color: black;
+    padding: 2px 6px;
+    border-radius: 50%;
+    font-size: 12px;
+}
+.imageTodayTodo{
+    width: 30px;
+    height: 30px;
+    background-image: url('../images/todayTask.png');
+    background-size: cover;;
+    display: inline-block;
+    margin-right: 10px;
+}
+
+/* this week*/
+.thisWeekTodos{
+    display: flex;
+    align-items: center;
+    font-size: 15px;
+    margin-top: 10px;
+}
+.thisWeekTodos:hover{
+    background-color: rgba(248, 241, 241,0.5);
+    color: black;
+    border-radius: 5px;
+
+}
+.thisWeekTodoCounter{
+    margin-left: 40px;
+    background-color: white;
+    color: black;
+    padding: 2px 6px;
+    border-radius: 50%;
+    font-size: 12px;
+}
+.imageThisWeekTodo{
+    width: 30px;
+    height: 30px;
+    background-image: url('../images/thisWeek.png');
+    background-size: cover;;
+    display: inline-block;
+    margin-right: 10px;
+}
+
+/*Completed Todos*/
+.completedTodos{
+    display: flex;
+    align-items: center;
+    font-size: 15px;
+    margin-top: 10px;
+}
+.completedTodos:hover{
+    background-color: rgba(248, 241, 241,0.5);
+    color: black;
+    border-radius: 5px;
+
+}
+.completedTodoCounter{
+    margin-left: 40px;
+    background-color: white;
+    color: black;
+    padding: 2px 6px;
+    border-radius: 50%;
+    font-size: 12px;
+}
+.imageCompletedTodo{
+    width: 30px;
+    height: 30px;
+    background-image: url('../images/completedTask.png');
+    background-size: cover;;
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.asideTitle2{
+    margin-top: 20px;
+    font-size:23px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+.addProject:hover{
+    background-color: rgba(248, 241, 241,0.5);
+    color: black;
+    border-radius: 5px;
+}
+
+
+/* Main styles */
+.myTodos{
+    color: white;
+    font-size: 30px;
+    margin: 20px;
+    display: inline-block;
+}
+.addTodoButton{
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #0784aa;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.addTodoButton:hover{
+    background-color: #055f75;
+}
+.hidden{
+    display: none;
+}
+
+
+/*form styles*/
+.formContainer{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    height: 80vh;
+    display: none;
+    
+}
+form label{
+    font-weight: bold;
+}
+form input, form textarea, form select{
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 100%;
+}
+form textarea{
+    resize: vertical;
+    height: 100px;
+}
+form button{
+    padding: 10px 15px; 
+    background-color: #0784aa;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+form button:hover{
+    background-color: #055f75;
+}
+.additionalNotes{
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.listContainer {
+    display: grid;
+    grid-template-columns: 1fr auto auto;
+    gap: 1rem;
+    align-items: center;
+    padding: 1rem;
+    margin: 0.5rem 0;
+    border-radius: 8px;
+    background-color: #f8f9fa;
+    border-left: 4px solid #6c757d;
+    transition: all 0.3s ease;
+}
+
+.listContainer:hover {
+    background-color: #e9ecef;
+    transform: translateX(4px);
+}
+
+/* Priority colors */
+.listContainer.low {
+    border-left-color: #28a745;
+}
+
+.listContainer.medium {
+    border-left-color: #ffc107;
+}
+
+.listContainer.high {
+    border-left-color: #dc3545;
+}
+
+/* Completed state */
+.listContainer.completed {
+    opacity: 0.7;
+    background-color: #e9ecef;
+}
+
+.listContainer.completed .todoTitle {
+    text-decoration: line-through;
+    color: #6c757d;
+}
+
+/* Title section */
+.titleMedium {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.todoTitle {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #212529;
+    margin: 0;
+}
+
+.priorityContainer {
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    padding: 0.2rem 0.6rem;
+    border-radius: 12px;
+    display: inline-block;
+    width: fit-content;
+}
+
+.low .priorityContainer {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.medium .priorityContainer {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.high .priorityContainer {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+/* Due date */
+.dueDateContainer {
+    color: #495057;
+    font-size: 0.9rem;
+    padding: 0.5rem;
+    background-color: white;
+    border-radius: 4px;
+    border: 1px solid #dee2e6;
+    min-width: 120px;
+    text-align: center;
+}
+
+/* Edit/Delete buttons */
+.editDelete {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.editBtn, .deleteBtn {
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.editBtn {
+    background-color: #007bff;
+    color: white;
+    border: none;
+}
+
+.editBtn:hover {
+    background-color: #0056b3;
+}
+
+.deleteBtn {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+}
+
+.deleteBtn:hover {
+    background-color: #c82333;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .listContainer {
+        grid-template-columns: 1fr;
+        gap: 0.75rem;
+    }
+    
+    .dueDateContainer {
+        min-width: 100%;
+    }
+    
+    .editDelete {
+        justify-content: flex-start;
+    }
+}

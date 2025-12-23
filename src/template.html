@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo</title>
+</head>
+<body>
+   
+    <aside >
+        <div class="todoAppTitle">Task Prior  ✔️</div>
+
+        <h1 class="asideTitle">General</h1>
+
+        <nav class="navigationBar">
+            <ul>
+               <div class="allTodos">
+                <div class="imageAllTodo"></div> 
+                All Todos <p class="allTodoCounter">0</p></div>
+
+                <div class="TodayTodos">
+                <div class="imageTodayTodo"></div> 
+                Today <p class="todayTodoCounter">0</p></div>
+
+                <div class="thisWeekTodos">
+                <div class="imageThisWeekTodo"></div> 
+                This Week <p class="thisWeekTodoCounter">0</p></div>
+
+                <div class="completedTodos">
+                <div class="imageCompletedTodo"></div> 
+                Completed <p class="completedTodoCounter">0</p></div>
+
+            </ul>
+        </nav>
+        <div  class="asideTitle2" ><h3>Projects</h1><h1 id="addProjectButton" class="addProject">+</h1></div>
+
+
+    </aside>
+    <main>
+        <h1 class="myTodos">My Todos</h1>
+        <button id="addTodoButton" class="addTodoButton">+ Add Todo</button>
+
+        <div class="formContainer">
+            <form id="todoForm" class="todoForm">
+                <label for="title">Title:</label><br>
+                <input type="text" id="title" name="title" required>
+
+
+                <label for="dueDate">Due Date:</label><br>
+                <input type="date" id="dueDate" name="dueDate" required>
+
+                <label for="priority">Priority:</label><br>
+                <select id="priority" name="priority" required>
+                    <option value="low">Low</option>
+                    <option value="medium">Medium</option>
+                    <option value="high">High</option>
+                </select><br>
+
+                <div class="additionalNotes">
+                    <h2>Additional Notes</h2>
+                    <label>Description (Optional):</label><br>
+                    <textarea id="additionalNotes" name="additionalNotes" rows="4" cols="50" placeholder="Enter task description"></textarea>
+                </div>
+                <hr>
+
+
+
+                <button type="submit">Add Todo</button>
+            </form>
+        </div>
+
+
+        <section id="displayTodos">
+            <div class="container">
+                <div class="completedBtn">
+                    <input type="radio"  name="completed" class="completed">
+                </div>
+                <div class="listContainer">
+                    <div class="titleMedium">
+                        <p class="todoTitle">Sample Todo Title</p>
+                        <p class="priorityContainer">Medium</p>
+                    </div>
+                    <div class="dueDateContainer">2024-12-31</div>
+                    <div class="editDelete">
+                        <div class="editBtn">Edit</div>
+                        <div class="deleteBtn">Delete</div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+    <footer>
+       
+    </footer>
+    
+</body>
+</html>
